@@ -1,1 +1,1 @@
-[Development Opdracht 1](https://i484133.luna.fhict.nl/index.html)
+[Development Opdracht 1](https://github.com/RoyBraks/semester-3/wiki/Development-Opdracht-1)
