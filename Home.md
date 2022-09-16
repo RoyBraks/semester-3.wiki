@@ -2,10 +2,13 @@
 
 Hier staan alle bestanden in van semester 3
 
-Discover:
+# Discover
 
 [Debriefing](https://github.com/RoyBraks/semester-3/wiki/Debriefing)
 
 [Discover Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Discover-Onderzoek)
 
 [Discover Interview](https://github.com/RoyBraks/semester-3/wiki/Discover-Interview)
+
+# Define
+
