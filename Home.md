@@ -12,7 +12,9 @@ Hier staan alle bestanden in van semester 3
 
 # Define
 
+[Uitgebreide Inspiration Wall](https://github.com/RoyBraks/semester-3/wiki/Uitgebreide-Inspiration-Wall)
+
 [Empathy Maps](https://github.com/RoyBraks/semester-3/wiki/Empathy-Maps)
 
-[Uitgebreide Inspiration Wall](https://github.com/RoyBraks/semester-3/wiki/Uitgebreide-Inspiration-Wall)
+
 
