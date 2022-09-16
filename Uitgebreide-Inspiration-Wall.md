@@ -1,6 +1,6 @@
 # Uitgebreide Inspiration Wall
 
-[Prikbord Define Fase](https://miro.com/app/board/uXjVPX-7DdM=/)
+[Prikbord Define Fase](https://miro.com/app/board/uXjVPX-7DdM=/?share_link_id=39434735286)
 
 # Wat hebben we gedaan?
 
