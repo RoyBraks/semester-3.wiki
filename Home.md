@@ -4,7 +4,7 @@ Hier staan alle bestanden in van semester 3
 
 Discover:
 
-[DiscoverDebriefing.pdf](https://github.com/RoyBraks/semester-3/files/9581578/DiscoverDebriefing.pdf)
+[Debriefing](https://github.com/RoyBraks/semester-3/wiki/Debriefing)
 
 [DiscoverOnderzoek.pdf](https://github.com/RoyBraks/semester-3/files/9581563/DiscoverOnderzoek.pdf)
 
