@@ -12,3 +12,5 @@ Hier staan alle bestanden in van semester 3
 
 # Define
 
+[Empathy Maps](https://github.com/RoyBraks/semester-3/wiki/Empathy-Maps)
+
