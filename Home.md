@@ -16,5 +16,7 @@ Hier staan alle bestanden in van semester 3
 
 [Empathy Maps](https://github.com/RoyBraks/semester-3/wiki/Empathy-Maps)
 
+[How Might We Questions](https://github.com/RoyBraks/semester-3/wiki/How-Might-We-Questions)
+
 
 
