@@ -18,7 +18,7 @@ Hier staan alle bestanden in van semester 3
 
 [How Might We Questions](https://github.com/RoyBraks/semester-3/wiki/How-Might-We-Questions)
 
-[Persona][Persona](https://github.com/RoyBraks/semester-3/wiki/Persona)
+[Persona](https://github.com/RoyBraks/semester-3/wiki/Persona)
 
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
