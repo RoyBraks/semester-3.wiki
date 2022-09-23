@@ -22,5 +22,7 @@ Hier staan alle bestanden in van semester 3
 
 # Development
 
+[Best, Good and Bad Practices](https://github.com/RoyBraks/semester-3/wiki/Best,-Good-and-Bad-Practices)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
