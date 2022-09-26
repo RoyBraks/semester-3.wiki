@@ -24,5 +24,7 @@ Hier staan alle bestanden in van semester 3
 
 [Best, Good and Bad Practices](https://github.com/RoyBraks/semester-3/wiki/Best,-Good-and-Bad-Practices)
 
+[Mindmaps](https://github.com/RoyBraks/semester-3/wiki/Mind-Maps)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
