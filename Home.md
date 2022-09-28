@@ -28,6 +28,7 @@ Hier staan alle bestanden in van semester 3
 
 # Deliver
 
+[Moodboard](https://github.com/RoyBraks/semester-3/wiki/Moodboard)
 
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
