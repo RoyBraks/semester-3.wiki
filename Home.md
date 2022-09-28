@@ -26,5 +26,8 @@ Hier staan alle bestanden in van semester 3
 
 [Mindmaps](https://github.com/RoyBraks/semester-3/wiki/Mind-Maps)
 
+# Deliver
+
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
