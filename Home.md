@@ -30,7 +30,7 @@ Hier staan alle bestanden in van semester 3
 
 [Moodboard](https://github.com/RoyBraks/semester-3/wiki/Moodboard)
 
-[POC](https://github.com/RoyBraks/semester-3/wiki/POC-Rijden-Onder-Invloed-Gok)
+[POC Rijden Onder Invloed Gok](https://github.com/RoyBraks/semester-3/wiki/POC-Rijden-Onder-Invloed-Gok)
 
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
