@@ -32,3 +32,11 @@
 
 [Development Opdracht 1](https://github.com/RoyBraks/semester-3/wiki/Development-Opdracht-1)
 
+# Professional Iterations: 
+
+Portfolio Designs, Retrospectives
+
+# Advice to stakeholder: 
+
+# Professional focus: 
+
