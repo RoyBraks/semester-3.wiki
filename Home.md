@@ -18,8 +18,6 @@ Hier staan alle bestanden in van semester 3
 
 [How Might We Questions](https://github.com/RoyBraks/semester-3/wiki/How-Might-We-Questions)
 
-[Persona](https://github.com/RoyBraks/semester-3/wiki/Persona)
-
 # Development
 
 [Best, Good and Bad Practices](https://github.com/RoyBraks/semester-3/wiki/Best,-Good-and-Bad-Practices)
