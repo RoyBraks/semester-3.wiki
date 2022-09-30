@@ -12,8 +12,6 @@
 
 [How Might We Questions](https://github.com/RoyBraks/semester-3/wiki/How-Might-We-Questions)
 
-[Persona](https://github.com/RoyBraks/semester-3/wiki/Persona)
-
 [Best, Good and Bad Practices](https://github.com/RoyBraks/semester-3/wiki/Best,-Good-and-Bad-Practices)
 
 [Mindmaps](https://github.com/RoyBraks/semester-3/wiki/Mind-Maps)
