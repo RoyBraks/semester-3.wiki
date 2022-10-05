@@ -20,4 +20,7 @@ We hebben veel informatie kunnen verkrijgen tijdens dit onderzoek. Veel nuttige 
 
 # Conclusie
 
-Met de informatie uit het onderzoek kunnen we zelfverzekerd en wijzer beginnen aan de define fase en een probleem kiezen waarmee we verder gaan dit semester.
+Met de informatie uit het onderzoek kunnen we zelfverzekerd en wijzer beginnen aan de define fase en een probleem kiezen waarmee we verder gaan dit semester. Verder hebben we een hoop inzichten gecreeërd uit dit onderzoek:
+
+![image](https://user-images.githubusercontent.com/99334263/194020948-aae17e39-0509-4754-97cb-fe7d1911b9df.png)
+
