@@ -8,7 +8,7 @@ We hebben how might we questions opgesteld aan de hand van onze onderzoeken en e
 
 # Waarom hebben we dat gedaan?
 
-Met deze vragen krijgen wij een duidelijk beeld over het probleem en kunnen wij betere oplossingen bedenken. Tijdens de development fase kunnen wij deze vragen beantwoorden en uitwerken.
+Deze vragen kunnen ons helpen om het probleem te verduidelijken en in de deliver fase een oplossing hiervoor kunnen kiezen uit de inspiration wall. 
 
 # Hoe hebben we dat gedaan?
 
@@ -17,6 +17,7 @@ We hebben gekeken naar alle problemen die uit onze onderzoeken zijn gekomen en v
 # Wat zijn de resultaten?
 
 We hebben uiteindelijk 14 HMW questions opgesteld. Hieruit hebben wij probleemoplossingen vastgesteld. 
+![image](https://user-images.githubusercontent.com/99334263/195286607-c7a12c3d-fa74-4905-8241-010413987284.png)
 
 # Conclusie
 
