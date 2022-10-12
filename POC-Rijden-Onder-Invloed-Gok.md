@@ -12,4 +12,4 @@ De poc staat op een website. De code bestaat uit html, css en javascript. Ik heb
 
 # Wat zijn de resultaten?
 
-We hebben nu een goed werkende poc voor het idee dat rijden onder invloed een gok. Dit maakt het idee duidelijker en interactief. 
+We hebben nu een goed werkende poc voor het idee dat rijden onder invloed een gok. Dit maakt het idee duidelijker en interactief voor de opdrachtgever. 
