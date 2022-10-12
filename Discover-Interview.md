@@ -18,6 +18,10 @@ We hebben eerst gekeken naar de vragen die we wilden stellen. Hierbij hebben we 
 
 De antwoorden op de interview vragen komen over het algemeen goed overeen met de onderzoeksresultaten. Hierbij zijn de resultaten uit het onderzoek geconformeerd en heeft het interview dus goed zijn werk gedaan.
 
+We hebben ook een aantal nieuwe inzichten gekregen door de interviews:
+
+![image](https://user-images.githubusercontent.com/99334263/195274751-03a50088-ca65-42e6-b78a-5d4e7643b988.png)
+
 # Conclusie
 
 Dit interview heeft een goede bijdrage geleverd aan de gehele discover fase. Het heeft onze onderzoeksresultaten geconformeerd. 
