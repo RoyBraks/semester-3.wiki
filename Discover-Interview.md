@@ -24,4 +24,4 @@ We hebben ook een aantal nieuwe inzichten gekregen door de interviews:
 
 # Conclusie
 
-Dit interview heeft een goede bijdrage geleverd aan de gehele discover fase. Het heeft onze onderzoeksresultaten geconformeerd. 
+Dit interview heeft een goede bijdrage geleverd aan de gehele discover fase. Het heeft onze onderzoeksresultaten geconformeerd en ook hebben we de bovenstaande inzichten gekregen. 
