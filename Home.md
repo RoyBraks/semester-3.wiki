@@ -32,5 +32,7 @@ Hier staan alle bestanden in van semester 3
 
 [POC App](https://github.com/RoyBraks/semester-3/wiki/POC-App)
 
+# Scrum
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
