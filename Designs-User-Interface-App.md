@@ -14,7 +14,7 @@ Voor de app hebben wij natuurlijk een design nodig om uiteindelijk de app te rea
 
 # Hoe heb ik dit gedaan?
 
-Ik heb eerst online gekeken naar verschillende voorbeelden van app designs. Hiervan heb ik een soort moodboard gemaakt. Hierdoor krijg ik inspiratie en een soort idee van hoe ik het eruit wil laten zien. Na het maken van het moodboard ben ik begonnen met designen.
+Ik heb eerst online gekeken naar verschillende voorbeelden van app designs. Hiervan heb ik een soort [moodboard](https://github.com/RoyBraks/semester-3/wiki/Moodboard-UI-Designs) gemaakt. Hierdoor krijg ik inspiratie en een soort idee van hoe ik het eruit wil laten zien. Na het maken van het moodboard ben ik begonnen met designen.
 
 # Wat zijn de resultaten?
 
@@ -22,4 +22,4 @@ Het eerste design vond ik niet heel mooi geworden. Het is redelijk onoverzichtel
 
 # Wat is de conclusie?
 
-Met deze appdesigns zouden we verder kunnen gaan in het maken van de app.
+Met deze appdesigns zouden we verder kunnen gaan in het maken van de app. Hier gaan we verder over beslissen in sprint 2.
