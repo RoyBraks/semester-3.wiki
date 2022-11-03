@@ -34,13 +34,15 @@ Hier staan alle bestanden in van semester 3
 
 # Scrum
 
-## sprint 1
+## Sprint 1
 
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
 
 [UI Designs App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
 
 [Moodboard UI](https://github.com/RoyBraks/semester-3/wiki/Moodboard-UI-Designs)
+
+[Brandguide I've Used](https://github.com/RoyBraks/semester-3/wiki/Brandguide-I've-Used)
 
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
