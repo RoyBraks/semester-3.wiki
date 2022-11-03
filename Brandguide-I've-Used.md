@@ -18,7 +18,7 @@ Eerst heb ik online gekeken wat er precies allemaal in een missie en visie staat
 
 ![image](https://user-images.githubusercontent.com/99334263/199695568-2075d13a-40c3-4a71-bd49-ebe411346ef0.png)
 
-Dit is het resultaat van de missie en visie
+Dit is het resultaat van de missie en visie.
 
 # Wat is de conclusie?
 
