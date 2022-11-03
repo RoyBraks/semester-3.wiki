@@ -44,7 +44,7 @@
 
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
 
-Portfolio Designs 
+[Portfolio Designs](https://github.com/RoyBraks/semester-3/wiki/Portfolio-Designs) 
 
 Retrospectives
 
