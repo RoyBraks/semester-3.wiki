@@ -34,6 +34,9 @@ Hier staan alle bestanden in van semester 3
 
 # Scrum
 
+## Retrospectives
+
+
 ## Sprint 1
 
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
