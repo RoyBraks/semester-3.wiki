@@ -1,0 +1,25 @@
+# Designs User Interface App
+
+![Schermafbeelding 2022-11-03 094832](https://user-images.githubusercontent.com/99334263/199682782-1aae7ab3-1dcb-4b28-aa9f-8eadf4eb5b57.jpg)
+![Schermafbeelding 2022-11-03 094918](https://user-images.githubusercontent.com/99334263/199682783-c178e2af-51c4-406c-befb-7d366b18edac.jpg)
+![Schermafbeelding 2022-11-03 094931](https://user-images.githubusercontent.com/99334263/199682785-c2c0b810-8ad2-4ac7-8e24-540ed00ae46e.jpg)
+
+# wat heb ik gedaan?
+
+Tijdens de eerste sprint heb ik gewerkt aan het maken van verschillende concepten voor het design van de app. Dit heb ik gedaan in Adobe XD. 
+
+# Waarom heb ik dit gedaan?
+
+Voor de app hebben wij natuurlijk een design nodig om uiteindelijk de app te realiseren.
+
+# Hoe heb ik dit gedaan?
+
+Ik heb eerst online gekeken naar verschillende voorbeelden van app designs. Hiervan heb ik een soort moodboard gemaakt. Hierdoor krijg ik inspiratie en een soort idee van hoe ik het eruit wil laten zien. Na het maken van het moodboard ben ik begonnen met designen.
+
+# Wat zijn de resultaten?
+
+Het eerste design vond ik niet heel mooi geworden. Het is redelijk onoverzichtelijk naar mijn mening. Hierna ben ik dus opnieuw begonnen. Toen heb ik de tweede gemaakt. Deze is naar mijn mening veel mooier en wat overzichtelijker. De derde heeft wat meer inzicht in andere middelen die de gebruiker uiteindelijk zelf kan kiezen. 
+
+# Wat is de conclusie?
+
+Met deze appdesigns zouden we verder kunnen gaan in het maken van de app.
