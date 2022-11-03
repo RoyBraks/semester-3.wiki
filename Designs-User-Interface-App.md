@@ -1,7 +1,16 @@
 # Designs User Interface App
 
+## Eerste Design:
 ![Schermafbeelding 2022-11-03 094832](https://user-images.githubusercontent.com/99334263/199682782-1aae7ab3-1dcb-4b28-aa9f-8eadf4eb5b57.jpg)
+![Schermafbeelding 2022-11-03 113541](https://user-images.githubusercontent.com/99334263/199699778-0bd6d98f-a286-43b1-8d18-383b51a1a26e.jpg)
+![Schermafbeelding 2022-11-03 113648](https://user-images.githubusercontent.com/99334263/199699844-91349f71-5b50-4f1b-9beb-bbc5498f6d8d.jpg)
+![Schermafbeelding 2022-11-03 113738](https://user-images.githubusercontent.com/99334263/199699999-c05501cd-a83d-48a5-acd1-1a215f8e686a.jpg)
+![Schermafbeelding 2022-11-03 113758](https://user-images.githubusercontent.com/99334263/199700125-6d790708-99af-44bf-8f6a-1243057232a0.jpg)
+
+## Tweede Design:
 ![Schermafbeelding 2022-11-03 094918](https://user-images.githubusercontent.com/99334263/199682783-c178e2af-51c4-406c-befb-7d366b18edac.jpg)
+
+## Derde Design:
 ![Schermafbeelding 2022-11-03 094931](https://user-images.githubusercontent.com/99334263/199682785-c2c0b810-8ad2-4ac7-8e24-540ed00ae46e.jpg)
 
 # wat heb ik gedaan?
