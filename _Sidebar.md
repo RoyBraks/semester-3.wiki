@@ -20,8 +20,6 @@
 
 [Moodboard UI](https://github.com/RoyBraks/semester-3/wiki/Moodboard-UI-Designs)
 
-
-
 # Interactive Design:
 
 [POC Rijden Onder Invloed Gok](https://github.com/RoyBraks/semester-3/wiki/POC-Rijden-Onder-Invloed-Gok)
@@ -41,6 +39,10 @@
 [Development Opdracht 1](https://github.com/RoyBraks/semester-3/wiki/Development-Opdracht-1)
 
 # Professional Iterations: 
+
+[UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
+
+[Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
 
 Portfolio Designs 
 
