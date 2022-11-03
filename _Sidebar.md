@@ -30,6 +30,10 @@
 
 [Brandguide I've Used](https://github.com/RoyBraks/semester-3/wiki/Brandguide-I've-Used)
 
+[UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
+
+[Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
+
 # Interactive Media Product: 
 
 # Transferable Code: 
