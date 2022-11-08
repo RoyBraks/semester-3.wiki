@@ -36,6 +36,7 @@ Hier staan alle bestanden in van semester 3
 
 ## Retrospectives
 
+[Double Diamond](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Double-Diamond)
 
 ## Sprint 1
 
