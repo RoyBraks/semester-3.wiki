@@ -40,6 +40,8 @@ Hier staan alle bestanden in van semester 3
 
 ## Sprint 1
 
+[Userstories](https://github.com/RoyBraks/semester-3/wiki/Userstories-App)
+
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
 
 [UI Designs App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
