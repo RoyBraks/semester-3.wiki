@@ -1,5 +1,13 @@
 # Prototypes Appdesign
 
+Design V1 (https://xd.adobe.com/view/22ca7d49-6dd0-4207-a07f-4b6d3e1bb019-7799/?fullscreen&hints=off)
+	
+Design V2 (https://xd.adobe.com/view/77e803b5-95b8-408b-8a32-1fe446539807-22bb/?fullscreen&hints=off)
+	
+Design V3 (https://xd.adobe.com/view/5b4e3c87-dcad-4241-8ab9-5683d729f8ff-0e1d/?fullscreen&hints=off)
+	
+Design V4 (https://xd.adobe.com/view/b25157e9-b3c7-4019-9185-27ced5b9cea7-e702/?fullscreen&hints=off)
+
 # Wat heb ik gedaan?
 
 Ik heb van een aantal designs bruikbare prototypes gemaakt. Met deze prototypes kunnen wij usertests gaan doen. 
