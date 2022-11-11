@@ -50,5 +50,7 @@ Hier staan alle bestanden in van semester 3
 
 [Prototypes Appdesigns](https://github.com/RoyBraks/semester-3/wiki/Prototypes-Appdesign)
 
+[Usertests Appdesign](https://github.com/RoyBraks/semester-3/wiki/Usertests-Appdesigns)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
