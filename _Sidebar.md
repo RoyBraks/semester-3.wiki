@@ -32,7 +32,9 @@
 
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
 
-# Interactive Media Product: 
+# Interactive Media Product: \
+
+[Prototypes Appdesigns](https://github.com/RoyBraks/semester-3/wiki/Prototypes-Appdesign)
 
 # Transferable Code: 
 
