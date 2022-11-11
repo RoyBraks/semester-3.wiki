@@ -48,5 +48,7 @@ Hier staan alle bestanden in van semester 3
 
 [Brandguide I've Used](https://github.com/RoyBraks/semester-3/wiki/Brandguide-I've-Used)
 
+[Prototypes Appdesigns](https://github.com/RoyBraks/semester-3/wiki/Prototypes-Appdesign)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
