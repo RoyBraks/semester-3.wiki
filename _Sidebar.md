@@ -49,7 +49,6 @@
 [UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
 
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
-al Iterations: 
 
 [UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
 
