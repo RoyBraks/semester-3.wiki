@@ -52,3 +52,40 @@ Extra dingen:
 Homepage knop is niet duidelijk dat dat de homepage is. 
 Quick add menu is fijn.
 
+### Persoon 2:
+
+Userstory 1:
+
+4 is het beste. Door het auto icoontje en plaatsing op het scherm.
+
+Userstory 2:
+
+3 is het fijnst. 1 is te strak qua design. Used substances is beter dan used resources.
+
+Userstory 3:
+
+2 en 4 zijn het fijnst door het quick add menu. 4 is overzichtelijker door de plaatsing van het quick add menu op het scherm. Ook is het minder druk qua design en ligt de focus op het menu.
+
+Userstory 4:
+
+Is onduidelijk bij alle designs. (Bij de designs wordt als eerst op de accident map geklikt).
+
+Userstory 5:
+
+De routeplanner in de accident map is handig. 3 en 4 werken dus het best.
+
+Userstory 6:
+
+Gebruik de rode markeringen. Hierdoor is het duidelijker dat het gaat om een ongeluk.
+
+Userstory 7: 
+
+Hoeveel dagen wel/niet gebruikt is fijn om te weten. Gebruik andere waardes in grafiek zoals aantal glazen etc. De BAC is wat onduidelijk. Gebruik een staafdiagriam of iets dergelijks.
+
+Vraag 8:
+
+Gaat als eerst naar settings.
+
+Overig:
+
+Dark mode setting op homepage neerzetten. Standaard openen in dark mode.
