@@ -82,7 +82,7 @@ Userstory 7:
 
 Hoeveel dagen wel/niet gebruikt is fijn om te weten. Gebruik andere waardes in grafiek zoals aantal glazen etc. De BAC is wat onduidelijk. Gebruik een staafdiagriam of iets dergelijks.
 
-Vraag 8:
+Userstory 8:
 
 Gaat als eerst naar settings.
 
