@@ -16,7 +16,7 @@ We hebben een pdf bestand gemaakt met verschillende user stories waarbij we hebb
 
 # Wat zijn de resultaten?
 
-##De resultaten van de usertests zijn dit:
+## De resultaten van de usertests zijn dit:
 
 ### Persoon 1:
 
