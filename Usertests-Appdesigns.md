@@ -89,3 +89,37 @@ Gaat als eerst naar settings.
 Overig:
 
 Dark mode setting op homepage neerzetten. Standaard openen in dark mode.
+
+### persoon 3:
+
+Userstory 1:
+
+4 is het fijnst want dat ziet er het fijnst uit als je hebt gedronken. Modern
+
+Userstory 2:
+
+3 Moderner. En grotere app secties
+
+Userstory 3:
+
+1 kun je preciezer toevoegen. 4 is best grote plek om te klikken. Mooiste design
+
+Userstory 4:
+
+3 klikt niet op teken. 1. Is handiger door rood
+
+Userstory 5:
+
+4 het fijnst door verschillende als je gedronken hebt. 1 is te veel doen als je gedronken hebt.
+
+Userstory 6:
+
+3 Niet eerst klikken op map icoontje. 4 makkelijk door rode bolletje map. 1 was makkelijkst door naamgeving icoontje.
+
+Userstory 7:
+
+Fijn dat je kan zien wat je hebt gedronken. Letters klein. 
+
+Userstory 8:
+
+Settings eerst.
