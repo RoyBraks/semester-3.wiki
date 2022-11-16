@@ -90,7 +90,7 @@ Overig:
 
 Dark mode setting op homepage neerzetten. Standaard openen in dark mode.
 
-### persoon 3:
+### Persoon 3:
 
 Userstory 1:
 
