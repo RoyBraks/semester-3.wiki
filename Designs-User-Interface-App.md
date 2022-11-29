@@ -35,7 +35,7 @@ Het eerste design vond ik niet heel mooi geworden. Het is redelijk onoverzichtel
 
 Toen heb ik de tweede gemaakt. Hetgeen wat ik heb meegenomen uit het eerste design is de timer (cirkel) waarbij je kan zien wanneer je weer mag rijden en het 'quick add' menu. Deze functies zijn voor de userstories belangrijk om op het hoofdscherm te houden. Hierna ben ik begonnen met het maken van een overzichtelijker design. Deze is naar mijn mening veel mooier en fijner te gebruiken. 
 
-De derde heeft wat meer inzicht in andere middelen die de gebruiker uiteindelijk zelf kan kiezen en deze was gemaakt om een soort donker thema toe te voegen aan de app. Een donkere modus vinden wij allemaal fijner om mee te werken, vooral als je al gedronken hebt en in een donkere omgeving bent.
+De derde heeft wat meer inzicht in andere middelen die de gebruiker uiteindelijk zelf kan kiezen en deze was gemaakt om een soort donker thema toe te voegen aan de app.
 
 # Wat is de conclusie?
 
