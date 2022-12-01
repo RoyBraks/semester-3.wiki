@@ -72,5 +72,7 @@ Hier staan alle bestanden in van semester 3
 
 [Vue Workshop](https://github.com/RoyBraks/semester-3/wiki/Vue-Workshop-Pim)
 
+[Conceptdocument](https://github.com/RoyBraks/semester-3/wiki/Conceptdocument)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
