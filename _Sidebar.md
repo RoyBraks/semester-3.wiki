@@ -78,6 +78,8 @@
 
 # Advice to stakeholder: 
 
+[Adviesrapport](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport)
+
 # Professional focus: 
 
 [Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
