@@ -12,7 +12,7 @@ Om te kunnen beginnen aan de development van de app hebben we een definitief des
 
 # Hoe hebben we dat gedaan?
 
-We hebben twee nieuwe designs gemaakt om opnieuw te user testen. In deze designs hebben we alle goede onderdelen uit de oude designs gepakt en in een nieuw design gedaan. Ikzelf heb het eerste design gemaakt:
+We hebben twee nieuwe designs gemaakt om opnieuw te [user testen](https://github.com/RoyBraks/semester-3/wiki/Usertest-Nieuwe-App-UI). In deze designs hebben we alle goede onderdelen uit de oude designs gepakt en in een nieuw design gedaan. Ikzelf heb het eerste design gemaakt:
 
 ![Schermafbeelding 2022-11-23 104311](https://user-images.githubusercontent.com/99334263/203522465-438c8da3-e57b-45b7-9866-086eaec74f94.jpg)
 ![Schermafbeelding 2022-11-23 111934](https://user-images.githubusercontent.com/99334263/203522541-6a422712-5d35-4aad-8e39-20c2f93f4258.jpg)
