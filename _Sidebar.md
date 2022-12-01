@@ -34,6 +34,8 @@
 
 [Usertests Appdesign](https://github.com/RoyBraks/semester-3/wiki/Usertests-Appdesigns)
 
+[Usertest Nieuwe App UI](https://github.com/RoyBraks/semester-3/wiki/Usertest-Nieuwe-App-UI)
+
 # Interactive Media Product:
 
 [Userstories](https://github.com/RoyBraks/semester-3/wiki/Userstories-App)
