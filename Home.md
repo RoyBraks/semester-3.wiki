@@ -40,6 +40,8 @@ Hier staan alle bestanden in van semester 3
 
 [Sprint 1](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Sprint-1)
 
+[Sprint 2](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Sprint-2)
+
 ## Sprint 1
 
 [Userstories](https://github.com/RoyBraks/semester-3/wiki/Userstories-App)
