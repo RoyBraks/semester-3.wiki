@@ -42,6 +42,8 @@
 
 [Prototypes Appdesigns](https://github.com/RoyBraks/semester-3/wiki/Prototypes-Appdesign)
 
+[Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
+
 # Transferable Code: 
 
 [Development Opdracht 1](https://github.com/RoyBraks/semester-3/wiki/Development-Opdracht-1)
@@ -49,6 +51,8 @@
 [Git Repo](https://github.com/RoyBraks/semester-3/wiki/Start-Git-Repo-App)
 
 [Git Branch](https://github.com/RoyBraks/semester-3/wiki/Git-branch-maken-en-mergen)
+
+[Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
 
 # Professional Iterations: 
 
