@@ -64,5 +64,7 @@ Hier staan alle bestanden in van semester 3
 
 [Git Repo](https://github.com/RoyBraks/semester-3/wiki/Start-Git-Repo-App)
 
+[Git Branch](https://github.com/RoyBraks/semester-3/wiki/Git-branch-maken-en-mergen)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
