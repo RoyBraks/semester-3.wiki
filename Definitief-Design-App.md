@@ -16,6 +16,7 @@ We hebben twee nieuwe designs gemaakt om opnieuw te user testen. In deze designs
 
 ![Schermafbeelding 2022-11-23 104311](https://user-images.githubusercontent.com/99334263/203522465-438c8da3-e57b-45b7-9866-086eaec74f94.jpg)
 ![Schermafbeelding 2022-11-23 111934](https://user-images.githubusercontent.com/99334263/203522541-6a422712-5d35-4aad-8e39-20c2f93f4258.jpg)
+
 In het eerste design heb ik gekozen om de ronde timer te houden. Hierin heb ik de tijdsaanduiding veranderd naar een duidelijkere aanduiding, want in de vorige soort digitale aanduiding kon het onduidelijk zijn dat het gaat om uren en minuten.
 
 De geschiedenis tab heb ik overgenomen van Ruben's design, want deze was het duidelijkst en qua design het mooist. Ook heb ik het quick add menu in het design gehouden, want uit de resultaten van de eerste user test kwam uit dat deze functie handig was bij gebruikers.
