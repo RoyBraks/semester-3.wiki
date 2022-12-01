@@ -72,6 +72,8 @@
 
 [Sprint 1](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Sprint-1)
 
+[Sprint 2](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Sprint-2)
+
 # Advice to stakeholder: 
 
 # Professional focus: 
