@@ -60,5 +60,7 @@ Hier staan alle bestanden in van semester 3
 
 [Definitief Design App](https://github.com/RoyBraks/semester-3/wiki/Definitief-Design-App)
 
+[Usertest Nieuwe App UI](https://github.com/RoyBraks/semester-3/wiki/Usertest-Nieuwe-App-UI)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
