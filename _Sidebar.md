@@ -52,6 +52,8 @@
 
 [UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
 
+[Definitief Design App](https://github.com/RoyBraks/semester-3/wiki/Definitief-Design-App)
+
 [Portfolio Designs](https://github.com/RoyBraks/semester-3/wiki/Portfolio-Designs) 
 
 ### Retrospectives
@@ -59,7 +61,6 @@
 [Retrospective Double Diamond](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Double-Diamond)
 
 [Sprint 1](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Sprint-1)
-
 
 # Advice to stakeholder: 
 
