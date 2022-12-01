@@ -66,5 +66,7 @@ Hier staan alle bestanden in van semester 3
 
 [Git Branch](https://github.com/RoyBraks/semester-3/wiki/Git-branch-maken-en-mergen)
 
+[Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
