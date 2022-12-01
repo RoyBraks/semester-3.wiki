@@ -48,6 +48,8 @@
 
 [Git Repo](https://github.com/RoyBraks/semester-3/wiki/Start-Git-Repo-App)
 
+[Git Branch](https://github.com/RoyBraks/semester-3/wiki/Git-branch-maken-en-mergen)
+
 # Professional Iterations: 
 
 [UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
