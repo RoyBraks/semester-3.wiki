@@ -68,5 +68,7 @@ Hier staan alle bestanden in van semester 3
 
 [Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
 
+[Vue Workshop](https://github.com/RoyBraks/semester-3/wiki/Vue-Workshop-Pim)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
