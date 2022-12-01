@@ -62,5 +62,7 @@ Hier staan alle bestanden in van semester 3
 
 [Usertest Nieuwe App UI](https://github.com/RoyBraks/semester-3/wiki/Usertest-Nieuwe-App-UI)
 
+[Git Repo](https://github.com/RoyBraks/semester-3/wiki/Start-Git-Repo-App)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
