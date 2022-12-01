@@ -58,7 +58,7 @@ Hier staan alle bestanden in van semester 3
 
 ## Sprint 2
 
-
+[Definitief Design App](https://github.com/RoyBraks/semester-3/wiki/Definitief-Design-App)
 
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
