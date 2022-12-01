@@ -26,5 +26,13 @@ Hierbij een screenshot van beide components
 
 Deze components worden aangeroepen in de settings page.
 
-Screenshot settingspage:
+Screenshot settingspage (Eerste drie instellingen zijn de switch knop. Onderste twee zijn dropdown menus):
+
 ![image](https://user-images.githubusercontent.com/99334263/205070375-40277499-36f0-4d06-a136-8891158e473e.png)
+
+Hierna ben ik begonnen met het maken van de werkende knoppen in de traveloptions page:
+
+![image](https://user-images.githubusercontent.com/99334263/205070912-a1601c3e-27b9-4342-ad3a-c979dc7ec80b.png)
+
+Hierbij heb ik gekeken naar het maken van input secties. De locaties zijn een typ input div. De datum en tijd zijn een date input en time input div. Als er op deze word geklikt kan de gebruiker een datum kiezen met een kalender en de tijd met een soort scroll menu. De knop "zie mogelijkheden" kan er een request worden gestuurd naar API die de alle mogelijke transport opties laat zien. Dit hebben wij nog niet mogelijk gemaakt.
+
