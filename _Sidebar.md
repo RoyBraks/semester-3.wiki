@@ -76,3 +76,7 @@
 
 # Professional focus: 
 
+[Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
+
+[Vue Workshop](https://github.com/RoyBraks/semester-3/wiki/Vue-Workshop-Pim)
+
