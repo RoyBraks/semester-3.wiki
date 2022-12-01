@@ -36,3 +36,7 @@ Hierna ben ik begonnen met het maken van de werkende knoppen in de traveloptions
 
 Hierbij heb ik gekeken naar het maken van input secties. De locaties zijn een typ input div. De datum en tijd zijn een date input en time input div. Als er op deze word geklikt kan de gebruiker een datum kiezen met een kalender en de tijd met een soort scroll menu. De knop "zie mogelijkheden" kan er een request worden gestuurd naar API die de alle mogelijke transport opties laat zien. Dit hebben wij nog niet mogelijk gemaakt.
 
+# Wat zijn de resultaten?
+
+We hebben nu een qua front-end werkende settings en traveloptions page. Hierbij moet alleen nog een back-end systeem aan worden toegevoegd. Met de traveloptions page laten wij een begin van een user story zien waarmee de stakeholder verder mee kan werken als hij dat wil.
+
