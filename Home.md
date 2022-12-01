@@ -74,5 +74,7 @@ Hier staan alle bestanden in van semester 3
 
 [Conceptdocument](https://github.com/RoyBraks/semester-3/wiki/Conceptdocument)
 
+[Adviesrapport](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
