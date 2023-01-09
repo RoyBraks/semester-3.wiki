@@ -76,5 +76,7 @@ Hier staan alle bestanden in van semester 3
 
 [Adviesrapport](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport)
 
+# Passion Project
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
