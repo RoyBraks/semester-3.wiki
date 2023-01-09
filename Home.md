@@ -78,5 +78,7 @@ Hier staan alle bestanden in van semester 3
 
 # Passion Project
 
+[Vacature Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Vacature-Onderzoek)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
