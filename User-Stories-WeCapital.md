@@ -1,5 +1,8 @@
 # User Stories WeCapital
 
+![image](https://user-images.githubusercontent.com/99334263/212300504-9a744908-4fac-4e10-a7a8-33eaf7ceb18b.png)
+
+
 [Requirements WeCapital.pdf](https://github.com/RoyBraks/semester-3/files/10410319/Requirements.WeCapital.pdf)
 
 # Wat heb ik gedaan?
