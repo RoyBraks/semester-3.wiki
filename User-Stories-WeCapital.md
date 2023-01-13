@@ -17,7 +17,9 @@ Ik heb contact gehad via de telefoon met de stakeholder om te praten over het co
 # Wat zijn de resultaten?
 
 Ik heb een MoSCoW lijst kunnen maken met alle requirements vanuit mij en de stakeholder:
+
 Must:
+
 1.	Als gebruiker wil ik kunnen zien hoeveel mijn investeringen bij elkaar waard zijn.
 2.	Als gebruiker wil ik zeker zijn dat mijn informatie veilig en privé blijft.
 3.	Als gebruiker wil ik aandelen via de app kunnen kopen (Broker in de app)
@@ -26,13 +28,19 @@ Must:
 6.	Als gebruiker wil ik crypto via de app kunnen kopen (Broker in de app)
 7.	Als gebruiker wil ik zien welke assets er trending zijn.
 8.	Als gebruiker wil ik technische analyse kunnen toepassen op charts
+
 Should
+
 1.	Als gebruiker wil ik mijn private keys van mijn crypto hebben
 2.	Als gebruiker wil ik een historie zien van mijn investeringen (Analytics)
+
 Could
+
 1.	Als gebruiker wil ik weten waar ik assets kan kopen. (Assets niet via app kopen)
 2.	Als gebruiker wil ik kunnen investeren in standaard portfolio’s
+
 Would
+
 1.	Als gebruiker wil ik mijn investeringen in de app kunnen invoeren (Geen broker in de app)
 
 # Wat is de conclusie?
