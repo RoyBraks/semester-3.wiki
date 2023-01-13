@@ -80,5 +80,7 @@ Hier staan alle bestanden in van semester 3
 
 [Vacature Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Vacature-Onderzoek)
 
+[Concurrenten Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Concurrenten-Onderzoek)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
