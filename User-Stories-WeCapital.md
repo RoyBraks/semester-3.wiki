@@ -14,7 +14,11 @@ Hierdoor weet ik wat ik als eerst ga realiseren in de begin fase van de developm
 
 Ik heb contact gehad via de telefoon met de stakeholder om te praten over het concept. Hierna heb ik gevraagd aan de stakeholder wat hij het liefst als eerst wil zien in de app en wat voor functionaliteiten het belangrijkst zijn. Hierna heb ik mijn advies gegeven over bepaalde functies. 
 
+Verder geef ik ook advies over de user stories in het adviesdocument.
+
 # Wat zijn de resultaten?
+
+Ik heb de stakeholder geadviseerd om het wel mogelijk te maken om assets to kopen via de app. Anders kloppen de USPs niet meer.
 
 Ik heb een MoSCoW lijst kunnen maken met alle requirements vanuit mij en de stakeholder:
 
