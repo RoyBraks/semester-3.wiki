@@ -25,6 +25,8 @@
 
 [Concurrenten Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Concurrenten-Onderzoek)
 
+[Mood board WeCapital](https://github.com/RoyBraks/semester-3/wiki/Moodboard-WeCapital-Design)
+
 
 # Interactive Design:
 
