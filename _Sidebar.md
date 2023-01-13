@@ -50,6 +50,8 @@
 
 [Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
 
+[User Stories WeCapital](https://github.com/RoyBraks/semester-3/wiki/User-Stories-WeCapital)
+
 # Transferable Code: 
 
 [Development Opdracht 1](https://github.com/RoyBraks/semester-3/wiki/Development-Opdracht-1)
