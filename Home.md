@@ -82,5 +82,7 @@ Hier staan alle bestanden in van semester 3
 
 [Concurrenten Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Concurrenten-Onderzoek)
 
+[User Stories WeCapital](https://github.com/RoyBraks/semester-3/wiki/User-Stories-WeCapital)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
