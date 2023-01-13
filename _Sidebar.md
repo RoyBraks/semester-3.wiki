@@ -22,6 +22,10 @@
 
 [Conceptdocument](https://github.com/RoyBraks/semester-3/wiki/Conceptdocument)
 
+
+[Concurrenten Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Concurrenten-Onderzoek)
+
+
 # Interactive Design:
 
 [POC Rijden Onder Invloed Gok](https://github.com/RoyBraks/semester-3/wiki/POC-Rijden-Onder-Invloed-Gok)
