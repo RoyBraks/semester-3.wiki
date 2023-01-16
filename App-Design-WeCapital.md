@@ -7,6 +7,12 @@
 ![image](https://user-images.githubusercontent.com/99334263/212706637-cede1fe0-ad65-43a7-a694-2dfa808fb62b.png)
 
 ## Home Scherm
+### Eerste Versies
+![image](https://user-images.githubusercontent.com/99334263/212707231-21f347bd-e565-47ea-b7f4-060ea4f05d2a.png)
+
+### Laatste Versies
+![image](https://user-images.githubusercontent.com/99334263/212707376-1ff377bc-1221-461d-83e0-d50fc4a8c41c.png)
+
 
 
 
