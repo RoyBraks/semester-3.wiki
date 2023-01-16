@@ -76,6 +76,8 @@
 
 [Portfolio Designs](https://github.com/RoyBraks/semester-3/wiki/Portfolio-Designs) 
 
+[App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
+
 ### Retrospectives
 
 [Retrospective Double Diamond](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Double-Diamond)
