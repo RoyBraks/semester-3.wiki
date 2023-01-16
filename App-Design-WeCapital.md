@@ -19,4 +19,9 @@
 ## Asset Scherm
 ![image](https://user-images.githubusercontent.com/99334263/212707509-ca6c46bb-63c1-4f8e-aca9-df9e3adfa12f.png)
 
+## Koop en verkoop Scherm
+![image](https://user-images.githubusercontent.com/99334263/212708218-ee785e41-439b-4676-bd86-fe0a26d9f4e5.png)
+
+## Advanced Chart Scherm (tradingview)
+![image](https://user-images.githubusercontent.com/99334263/212708372-a0e47ef3-e9c9-43fd-8404-fc96648d367d.png)
 
