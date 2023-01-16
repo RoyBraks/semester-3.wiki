@@ -25,3 +25,5 @@
 ## Advanced Chart Scherm (tradingview)
 ![image](https://user-images.githubusercontent.com/99334263/212708372-a0e47ef3-e9c9-43fd-8404-fc96648d367d.png)
 
+# Wat heb ik gedaan?
+Ik heb een design gemaakt voor de app. Hierbij heb ik alle mogelijke [must haves](https://github.com/RoyBraks/semester-3/wiki/User-Stories-WeCapital) uitgewerkt.
