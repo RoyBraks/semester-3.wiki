@@ -13,6 +13,10 @@
 ### Laatste Versies
 ![image](https://user-images.githubusercontent.com/99334263/212707376-1ff377bc-1221-461d-83e0-d50fc4a8c41c.png)
 
+## Invest Scherm
+![image](https://user-images.githubusercontent.com/99334263/212707584-8401a114-a33a-40ab-a7cb-b11a69a22f48.png)
 
+## Asset Scherm
+![image](https://user-images.githubusercontent.com/99334263/212707509-ca6c46bb-63c1-4f8e-aca9-df9e3adfa12f.png)
 
 
