@@ -27,3 +27,17 @@
 
 # Wat heb ik gedaan?
 Ik heb een design gemaakt voor de app. Hierbij heb ik alle mogelijke [must haves](https://github.com/RoyBraks/semester-3/wiki/User-Stories-WeCapital) uitgewerkt.
+
+# Waarom heb ik dit gedaan?
+Voor de app heb ik een design nodig.
+
+# Hoe heb ik dit gedaan?
+Ik heb dit gedaan in adobe XD. Hier heb ik de designs gemaakt. Voor de designs heb ik vooral Revolut gebruikt voor inspiratie:
+
+![image](https://user-images.githubusercontent.com/99334263/212723394-74507c25-7672-424c-803f-cf6574bcff8c.png)
+
+![image](https://user-images.githubusercontent.com/99334263/212723433-75071402-625c-49df-8626-72bed2104484.png)
+
+![image](https://user-images.githubusercontent.com/99334263/212723464-032dfafc-47ce-4b02-afc9-6cc81c10bdad.png)
+
+Met deze screenshot heb ik de designs gemaakt.
