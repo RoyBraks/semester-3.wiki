@@ -15,6 +15,7 @@ Ik heb dit geschreven voor als de stakeholder verder wil met het maken van de ap
 
 Ik heb het adviesrapport van I've Used gebruikt als template. Dit adviesrapport was goed dus daarom heb ik dat gedaan. 
 
+In versie twee heb ik het advies aan de stakeholder ook toegevoegd.
 # Wat is het resultaat?
 
 Ik heb een adviesrapport geschreven met alle informatie die nodig is om verder te gaan met de app. 
