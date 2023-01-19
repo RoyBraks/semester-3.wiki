@@ -54,6 +54,8 @@
 
 [User Stories WeCapital](https://github.com/RoyBraks/semester-3/wiki/User-Stories-WeCapital)
 
+[Development WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
+
 # Transferable Code: 
 
 [Development Opdracht 1](https://github.com/RoyBraks/semester-3/wiki/Development-Opdracht-1)
