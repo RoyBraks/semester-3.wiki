@@ -22,7 +22,6 @@
 
 [Conceptdocument](https://github.com/RoyBraks/semester-3/wiki/Conceptdocument)
 
-
 [Concurrenten Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Concurrenten-Onderzoek)
 
 [Mood board WeCapital](https://github.com/RoyBraks/semester-3/wiki/Moodboard-WeCapital-Design)
@@ -82,6 +81,8 @@
 [Portfolio Designs](https://github.com/RoyBraks/semester-3/wiki/Portfolio-Designs) 
 
 [App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
+
+[Development WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
 
 ### Retrospectives
 
