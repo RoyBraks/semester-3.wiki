@@ -20,7 +20,9 @@ Ik heb gewerkt in een Vue project. Als eerst ben ik begonnen met het maken van d
 - Alle data van de top 3 crypto die het meest in prijs zijn gezakt in de afgelopen 24 uur.
 - De huidige prijs, prijsverandering en informatie van bitcoin, ethereum en cardano.
 
-Verder heb ik pinia gebruikt om fictieve hoeveelheid investeren op te slaan. Hierbij wordt een store aangemaakt in pinia met een nummer die kan worden aangepast als je op de investering klinkt. Deze hoeveelheid wordt later vermenigvuldigd met de huidige prijs van de crypto. 
+Verder heb ik pinia gebruikt om fictieve hoeveelheid investeren op te slaan. Hierbij wordt een store aangemaakt in pinia met een nummer die kan worden aangepast als je op de investering klinkt. Deze hoeveelheid wordt later vermenigvuldigd met de huidige prijs van de crypto.
+
+Hierbij heb ik in de loop van tijd de code meer efficiënt gemaakt door bijvoorbeeld dingen in components te zetten en bepaalde repeterende code te veranderen naar efficiëntere code. Dit is allemaal te zien in de repository in git.
 
 # Wat zijn de resultaten?
 
