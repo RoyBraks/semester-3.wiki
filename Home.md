@@ -96,5 +96,7 @@ Hier staan alle bestanden in van semester 3
 
 [Expert Review WeCapital](https://github.com/RoyBraks/semester-3/wiki/Expert-review-WeCapital)
 
+[Retrospective Semester](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Semester)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
