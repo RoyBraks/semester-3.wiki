@@ -86,7 +86,7 @@ Hier staan alle bestanden in van semester 3
 
 [Mood board WeCapital](https://github.com/RoyBraks/semester-3/wiki/Moodboard-WeCapital-Design)
 
-[App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
+[Interactief App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
 
 [Development WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
 
