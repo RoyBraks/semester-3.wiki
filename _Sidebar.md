@@ -92,6 +92,8 @@
 
 [Adviesrapport](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport)
 
+[Adviesrapport WeCapital](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport-WeCapital)
+
 # Professional focus: 
 
 [Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
