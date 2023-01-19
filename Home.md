@@ -94,5 +94,7 @@ Hier staan alle bestanden in van semester 3
 
 [Adviesrapport WeCapital](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport-WeCapital)
 
+[Expert Review WeCapital](https://github.com/RoyBraks/semester-3/wiki/Expert-review-WeCapital)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
