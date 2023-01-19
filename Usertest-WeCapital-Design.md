@@ -1,5 +1,6 @@
 # Usertest WeCapital Design
 
+[Usertest WeCapital User Stories.pdf](https://github.com/RoyBraks/semester-3/files/10461177/Usertest.WeCapital.User.Stories.pdf)
 
 # Wat heb ik gedaan?
 
