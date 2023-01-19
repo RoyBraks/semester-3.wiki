@@ -105,3 +105,5 @@
 
 [Vacature Onderzoek](https://github.com/RoyBraks/semester-3/wiki/Vacature-Onderzoek)
 
+[Development WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
+
