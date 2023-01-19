@@ -1,5 +1,9 @@
 # App Design WeCapital
 
+Einddesign:
+
+https://xd.adobe.com/view/f3afe1b4-10d6-4dd4-953f-884bd1ec63d0-a6fc/?fullscreen&hints=off
+
 ## Inlog Scherm
 ### Eerste Versie
 ![image](https://user-images.githubusercontent.com/99334263/212706492-6a3fe9f8-2bf0-4fe5-b0b2-0f94cbabe493.png)
