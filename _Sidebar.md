@@ -45,6 +45,7 @@
 
 [Interactief App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
 
+[Usertest WeCapital Design](https://github.com/RoyBraks/semester-3/wiki/Usertest-WeCapital-Design)
 
 # Interactive Media Product:
 
