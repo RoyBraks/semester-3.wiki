@@ -88,5 +88,7 @@ Hier staan alle bestanden in van semester 3
 
 [App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
 
+[Development WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
+
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
 
