@@ -47,6 +47,8 @@
 
 [Usertest WeCapital Design](https://github.com/RoyBraks/semester-3/wiki/Usertest-WeCapital-Design)
 
+[Expert Review WeCapital](https://github.com/RoyBraks/semester-3/wiki/Expert-review-WeCapital)
+
 # Interactive Media Product:
 
 [Userstories](https://github.com/RoyBraks/semester-3/wiki/Userstories-App)
