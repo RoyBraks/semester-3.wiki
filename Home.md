@@ -90,6 +90,8 @@ Hier staan alle bestanden in van semester 3
 
 [Development WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
 
+[Usertest WeCapital Design](https://github.com/RoyBraks/semester-3/wiki/Usertest-WeCapital-Design)
+
 [Adviesrapport WeCapital](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport-WeCapital)
 
 # [Andere Projecten](https://github.com/RoyBraks/semester-3/wiki/Andere-Projecten)
