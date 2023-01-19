@@ -44,6 +44,9 @@
 
 [Usertest Nieuwe App UI](https://github.com/RoyBraks/semester-3/wiki/Usertest-Nieuwe-App-UI)
 
+[Interactief App Design WeCapital](https://github.com/RoyBraks/semester-3/wiki/App-Design-WeCapital)
+
+
 # Interactive Media Product:
 
 [Userstories](https://github.com/RoyBraks/semester-3/wiki/Userstories-App)
