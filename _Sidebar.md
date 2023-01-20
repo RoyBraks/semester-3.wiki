@@ -79,8 +79,6 @@
 
 [Logo Designs](https://github.com/RoyBraks/semester-3/wiki/Design-Logo-I've-Used)
 
-[UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
-
 [Definitief Design App](https://github.com/RoyBraks/semester-3/wiki/Definitief-Design-App)
 
 [Portfolio Designs](https://github.com/RoyBraks/semester-3/wiki/Portfolio-Designs) 
