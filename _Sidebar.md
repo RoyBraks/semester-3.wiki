@@ -95,6 +95,8 @@
 
 [Sprint 2](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Sprint-2)
 
+[Retrospective Semester](https://github.com/RoyBraks/semester-3/wiki/Retrospective-Semester)
+
 # Advice to stakeholder: 
 
 [Adviesrapport](https://github.com/RoyBraks/semester-3/wiki/Adviesrapport)
