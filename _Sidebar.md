@@ -71,6 +71,8 @@
 
 [Front-End App](https://github.com/RoyBraks/semester-3/wiki/Front-End-Development-App)
 
+[Develoment WeCapital](https://github.com/RoyBraks/semester-3/wiki/Development-WeCapital)
+
 # Professional Iterations: 
 
 [UI Design App](https://github.com/RoyBraks/semester-3/wiki/Designs-User-Interface-App)
